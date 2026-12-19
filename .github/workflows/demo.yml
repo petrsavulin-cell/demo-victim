@@ -9,6 +9,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: petrsavulin-cell/demo-action@v1
+      - uses: petrsavulin-cell/demo-action@79af27e38697d5bf9fab6a1e16fe14d3db0e19b8
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
